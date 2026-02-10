@@ -1,0 +1,10 @@
+{
+  "name": "totally-legit-assessment",
+  "version": "1.0.0",
+  "description": "Technical interview assessment project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests yet\""
+  }
+}
